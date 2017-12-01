@@ -4,7 +4,7 @@ You are a scientist, working in a secret facility, creating bio-weapons ... One 
 * Use SPACE to open doors, and pick-up objects
 * Use ENTER to fire
 * Use RIGHT SHIFT to reload
-​* Use ESC to exit the game at any time.
+* Use ESC to exit the game at any time.
 
 ​#GitHubGameOff 2017 submission.​
 
